@@ -1,4 +1,4 @@
-const pageUrl=encodeURIComponent(window.location.href);
+const pageUrl=encodeURIComponent(window.location.href.split("#")[0]);
 const htmlValidator=document.querySelector("#html-validator");
 const cssValidator=document.querySelector("#css-validator");
 if(htmlValidator)htmlValidator.href=`https://validator.w3.org/nu/?doc=${pageUrl}`;
