@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Přehled základů algoritmizace, zápisu algoritmů a vývojových diagramů. Procvičte si znalosti v krátkém testu.">
+  <meta name="theme-color" content="#101827">
+  <title>Algoritmy jednoduše | Základy algoritmizace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#uvod"><span class="brand-mark">A</span> ALGOLAB</a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#zaklady">Základy</a><a href="#zapisy">Zápisy</a><a href="#diagramy">Diagramy</a><a href="#test">Test</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="uvod">
+      <div class="hero-content">
+        <p class="eyebrow">PRŮVODCE ALGORITMIZACÍ</p>
+        <h1>Algoritmy.<br><span>Od nápadu k řešení.</span></h1>
+        <p class="hero-lead">Nauč se přemýšlet v přesných krocích. Objev, co dělá algoritmus správným, jak ho zapsat a jak číst vývojový diagram.</p>
+        <a class="button button-primary" href="#zaklady">Začít objevovat <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustrace propojených kroků algoritmu">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="node node-main">A → B</div><div class="node node-top">START</div>
+        <div class="node node-left">VSTUP</div><div class="node node-right">IF?</div>
+        <div class="node node-bottom">VÝSTUP</div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">+</span>
+      </div>
+    </section>
+
+    <section class="section" id="zaklady">
+      <div class="section-heading"><p class="eyebrow">01 / ZÁKLADY</p><h2>Co je algoritmus?</h2></div>
+      <div class="intro-grid">
+        <p class="large-copy">Algoritmus je <strong>přesný postup</strong>, který popisuje jednotlivé kroky potřebné k vykonání určité činnosti.</p>
+        <div class="note-card"><span class="note-icon">i</span><p>Programování začíná návrhem algoritmu. Teprve potom se postup přepisuje do konkrétního programovacího jazyka.</p></div>
+      </div>
+      <h3>Šest vlastností správného algoritmu</h3>
+      <div class="feature-grid">
+        <article class="feature-card"><span>01</span><h4>Konečnost</h4><p>Algoritmus musí mít začátek a konec a po konečném počtu kroků skončit.</p></article>
+        <article class="feature-card"><span>02</span><h4>Věcná správnost</h4><p>Používá správné vzorce a postupy, aby vracel správné výsledky.</p></article>
+        <article class="feature-card"><span>03</span><h4>Jednoznačnost</h4><p>Každý krok musí být jasný a musí být ošetřeny všechny možnosti rozhodování.</p></article>
+        <article class="feature-card"><span>04</span><h4>Obecnost</h4><p>Řeší celou skupinu úloh, nejen jeden konkrétní případ.</p></article>
+        <article class="feature-card"><span>05</span><h4>Opakovatelnost</h4><p>Stejné vstupy za stejných podmínek vedou vždy ke stejnému výsledku.</p></article>
+        <article class="feature-card"><span>06</span><h4>Srozumitelnost</h4><p>Zápis je čitelný a pochopitelný pro autora i další programátory.</p></article>
+      </div>
+      <div class="warning-card"><strong>Pozor na podmínky řešitelnosti</strong><p>Před výpočtem je potřeba ošetřit například dělení nulou nebo odmocninu ze záporného čísla v oboru reálných čísel.</p></div>
+    </section>
+
+    <section class="section section-muted" id="zapisy">
+      <div class="section-heading"><p class="eyebrow">02 / ZÁPIS ALGORITMŮ</p><h2>Jeden postup, různé podoby</h2><p>Algoritmus lze popsat několika způsoby. Každý se hodí pro jinou situaci.</p></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Forma zápisu</th><th>K čemu se hodí</th><th>Hlavní výhoda</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Slovní vyjádření</strong></td><td>Návody, recepty, komunikace s laiky</td><td>Srozumitelné i bez znalosti programování</td></tr>
+            <tr><td><strong>Matematický zápis</strong></td><td>Úlohy popsané vzorci a vztahy</td><td>Jednoznačný pro odborníky</td></tr>
+            <tr><td><strong>Rozhodovací tabulky</strong></td><td>Více kombinací vstupů a jednoduchá řešení</td><td>Přehledné a snadno kontrolovatelné</td></tr>
+            <tr><td><strong>Vývojové diagramy</strong></td><td>Grafické znázornění postupu</td><td>Názorné a vhodné pro dokumentaci</td></tr>
+            <tr><td><strong>Počítačový program</strong></td><td>Provedení algoritmu počítačem</td><td>Lze jej přeložit do strojového kódu</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="code-example"><div><span class="eyebrow">PŘÍKLAD ZÁPISU</span><h3>Součet dvou čísel</h3><p>Matematický zápis musí zachovat správnou prioritu operací.</p></div><pre><code>Čti: A, B
+SOUCET := A + B
+Zobraz: SOUCET</code></pre></div>
+      <p class="tip"><strong>Tip:</strong> Zlomek \((A+B)/(C+D)\) zapisujeme se závorkami: <code>X := (A+B) / (C+D)</code>.</p>
+    </section>
+
+    <section class="section" id="diagramy">
+      <div class="section-heading"><p class="eyebrow">03 / VÝVOJOVÉ DIAGRAMY</p><h2>Čti značky jako mapu</h2><p>Diagram se standardně čte shora dolů a zleva doprava. Šipky ukazují návaznost kroků.</p></div>
+      <div class="diagram-grid">
+        <article class="diagram-card"><div class="symbol symbol-oval">Začátek / Konec</div><h3>Mezní značka</h3><p>Ovál označuje začátek nebo konec programu.</p></article>
+        <article class="diagram-card"><div class="symbol symbol-io">Čti: A</div><h3>Vstup / Výstup</h3><p>Kosodélník načítá data nebo zobrazuje výsledek.</p></article>
+        <article class="diagram-card"><div class="symbol symbol-process">A := A + B</div><h3>Zpracování</h3><p>Obdélník představuje výpočet nebo změnu dat.</p></article>
+        <article class="diagram-card"><div class="symbol symbol-decision">A &gt; B?</div><h3>Rozhodování</h3><p>Kosočtverec rozděluje postup podle podmínky na dvě větve.</p></article>
+        <article class="diagram-card"><div class="symbol symbol-hex">3 opakování</div><h3>Příprava</h3><p>Šestiúhelník označuje přípravu cyklu s daným počtem opakování.</p></article>
+        <article class="diagram-card"><div class="symbol symbol-connector">1</div><h3>Spojka</h3><p>Kolečko propojuje přerušené části diagramu. Obě spojky mají stejné číslo.</p></article>
+      </div>
+      <div class="subprogram"><span class="subprogram-symbol">│ Podprogram │</span><p><strong>Podprogram</strong> je samostatná opakovaně použitelná část programu, která pomáhá zjednodušit strukturu a ladění.</p></div>
+    </section>
+
+    <section class="section quiz-section" id="test">
+      <div class="section-heading"><p class="eyebrow">04 / OVĚŘ SI ZNALOSTI</p><h2>Rychlý test</h2><p>Odpověz na pět otázek a zjisti, co už máš v malíku.</p></div>
+      <form id="quiz-form" class="quiz-card">
+        <div id="question-area" aria-live="polite"></div>
+        <div class="quiz-footer"><span id="progress">Otázka 1 z 5</span><button class="button button-primary" id="next-button" type="button">Další otázka →</button></div>
+        <div id="result" class="result" role="status" hidden></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#uvod"><span class="brand-mark">A</span> ALGOLAB</a>
+    <p>Uč se postupně. Přemýšlej přesně.</p>
+    <nav class="footer-links" aria-label="Validace a zdroje">
+      <a id="html-validator" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">Validovat HTML</a>
+      <a id="css-validator" href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">Validovat CSS</a>
+      <a href="https://github.com/morty/googlesearch/citace.md" target="_blank" rel="noopener noreferrer">Citace a zdroje</a>
+    </nav>
+  </footer>
+</body>
+</html>
